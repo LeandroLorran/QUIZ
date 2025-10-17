@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz de Tecnologia</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Quiz de Tecnologia</h1>
+
+    <div id="user-section">
+      <label>Digite seu nome:</label>
+      <input type="text" id="username" placeholder="Seu nome">
+      <button id="startBtn">Iniciar Quiz</button>
+    </div>
+
+    <div id="quiz-section" class="hidden">
+      <div id="question-container">
+        <p id="question"></p>
+        <div id="answers"></div>
+        <button id="nextBtn" class="hidden">Próxima</button>
+      </div>
+    </div>
+
+    <div id="result-section" class="hidden">
+      <h2>Resultado</h2>
+      <p id="summary"></p>
+      <canvas id="resultChart" width="300" height="300"></canvas>
+      <button onclick="window.location.reload()">Reiniciar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
